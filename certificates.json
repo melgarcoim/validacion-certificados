@@ -58,5 +58,118 @@
     "modalidad":"Presencial",
     "fecha":"DEL 20 DE NOVIEMBRE DE 2025 AL 15 DE ENERO DE 2026",
     "qr": "PAB-LMAG.jpg"
+  },
+
+
+
+  {
+    "code":"CRBFG-31-INY/AZDM",
+    "nombre":"ASIEL ZAMIR DIAZ MAMANI",
+    "ci":"13231584",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-AZDM.jpg"
+  },
+  {
+    "code":"CRBFG-28-INY/ELM",
+    "nombre":"ELBA LOPEZ MARQUEZ",
+    "ci":"1933932",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-ELM.jpg"
+  },
+  {
+    "code":"CRBFG-25-INY/EPH",
+    "nombre":"ESTEBAN PEREZ HINOJOSA",
+    "ci":"7644222",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-EPH.jpg"
+  },
+  {
+    "code":"CRBFG-22-INY/FJRV",
+    "nombre":"FABIO JHUNIOR RIVERA VENEGAS",
+    "ci":"16482927",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-FJRV.jpg"
+  },
+  {
+    "code":"CRBFG-23-INY/FMS",
+    "nombre":"FRANCISCO MENDEZ SIANI",
+    "ci":"15048375",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-FMS.jpg"
+  },
+  {
+    "code":"CRBFG-27-INY/JFFL",
+    "nombre":"JUAN FRANCISCO FRANCO LOPEZ",
+    "ci":"7644159",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-JFFL.jpg"
+  },
+  {
+    "code":"CRBFG-30-INY/JMSA",
+    "nombre":"JOSE MARIA SUAREZ ACHIVARE",
+    "ci":"13232171",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-JMSA.jpg"
+  },
+  {
+    "code":"CRBFG-26-INY/KHM",
+    "nombre":"KARINA HERRERA MERCADO",
+    "ci":"4193458",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-KHM.jpg"
+  },
+  {
+    "code":"CRBFG-29-INY/MAA",
+    "nombre":"MERCEDES ANTEZANA ARTEAGA",
+    "ci":"5593276",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-MAA.jpg"
+  },
+  {
+    "code":"CRBFG-21-INY/NSSR",
+    "nombre":"NAYELY SAHORY SIANI RAPU",
+    "ci":"12912336",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-NSSR.jpg"
+  },
+  {
+    "code":"CRBFG-24-INY/SMM",
+    "nombre":"SHIRLEY MONTERO MENDEZ",
+    "ci":"15641014",
+    "curso":"Técnicas básicas de inyectable",
+    "horas":"30 horas",
+    "modalidad":"Presencial",
+    "fecha":"DEL 5 DE ENERO DE 2026 AL 30 DE ENERO DE 2026",
+    "qr": "INY-SMM.jpg"
   }
 ]
